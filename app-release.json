@@ -1,0 +1,14 @@
+{
+  "appName": "Royal Gully Scorer",
+  "packageId": "com.royalgully.scorer",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "minAndroid": "Android 8.0+ (API 26)",
+  "fileName": "royal-gully-scorer.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/code4mani/royal-gully-scorer-releases/main/royal-gully-scorer.apk",
+  "releasesPageUrl": "https://github.com/code4mani/royal-gully-scorer-releases/releases/latest",
+  "sizeBytes": 1740837,
+  "sizeLabel": "1.7 MB",
+  "sha256": "afcdbf12664f50268b3a5fa20020531a447af790ec266fc776d2f9008b2504fc",
+  "builtAt": "2026-12-31T04:46:43Z"
+}
