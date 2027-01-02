@@ -1,14 +1,19 @@
 {
   "appName": "Royal Gully Scorer",
   "packageId": "com.royalgully.scorer",
-  "version": "1.2.0",
-  "versionCode": 3,
+  "version": "1.6.2",
+  "versionCode": 9,
   "minAndroid": "Android 8.0+ (API 26)",
-  "fileName": "royal-gully-scorer-v1.2.0.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/code4mani/royal-gully-scorer-releases/main/royal-gully-scorer-v1.2.0.apk",
+  "fileName": "royal-gully-scorer-v1.6.2.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/code4mani/royal-gully-scorer-releases/main/royal-gully-scorer-v1.6.2.apk",
   "releasesPageUrl": "https://github.com/code4mani/royal-gully-scorer-releases/releases/latest",
-  "sizeBytes": 1822757,
-  "sizeLabel": "1.7 MB",
-  "sha256": "ce3b5a07766230a87c5fdd6911c7dbdc2e825c4520ddc2f8d88c10813f0d8638",
-  "builtAt": "2027-01-01T17:23:17Z"
+  "sizeBytes": 1954112,
+  "sizeLabel": "1.9 MB",
+  "sha256": "46e8755af9b373ef7b642542cf072d6a8f3240003d44bc05a35337107be243f7",
+  "builtAt": "2027-01-02T12:54:12Z",
+  "releaseNotes": [
+    "Removed REQUEST_INSTALL_PACKAGES permission & R8 obfuscation to reduce Google Play Protect false positives",
+    "Check for Updates now opens the APK download in your browser instead of installing from inside the app",
+    "Seamless in-place update from v1.6.0 / v1.6.1 (v1.5.0 or earlier: Export JSON backup, uninstall old app, install v1.6.2, then Import backup)"
+  ]
 }

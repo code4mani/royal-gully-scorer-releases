@@ -3,16 +3,28 @@
 Public release APKs for the **100% offline-only** Native Android **Royal Gully Scorer** app (`com.royalgully.scorer`, Android 8.0+ / API 26+).
 
 - **Download Page:** https://royal-gully-scorer.web.app/download
-- **Direct APK (v1.2.0):** https://raw.githubusercontent.com/code4mani/royal-gully-scorer-releases/main/royal-gully-scorer-v1.2.0.apk
-- **Latest Version:** `1.2.0` (`versionCode 3`)
-- **Size:** `1.7 MB` (`1822757` bytes)
-- **SHA-256:** `ce3b5a07766230a87c5fdd6911c7dbdc2e825c4520ddc2f8d88c10813f0d8638`
-- **Built:** `2027-01-01T17:23:17Z`
+- **Direct APK (v1.6.2):** https://raw.githubusercontent.com/code4mani/royal-gully-scorer-releases/main/royal-gully-scorer-v1.6.2.apk
+- **Latest Version:** `1.6.2` (`versionCode 9`)
+- **Size:** `1.9 MB` (`1954112` bytes)
+- **APK SHA-256:** `46e8755af9b373ef7b642542cf072d6a8f3240003d44bc05a35337107be243f7`
+- **Release Signing Certificate (SHA-256):** `b8d57cf0dd150013fbd582a275e2bc2407354b04106547f8f1d71c37fa5f14f0`
+- **Built:** `2027-01-02T12:54:12Z`
 
-## What's New in v1.2.0
-- **Power Keeper Mode (Changeable Anytime):** Toggle Power Keeper ON/OFF during setup, in the Quick Config bar, in Match Configuration, or right inside the Wicket sheet. **Stumped** and **Caught Behind (WK)** appear only when Power Keeper is enabled (and remain restricted on Free Hits).
-- **Players / Team & Common Player Controls:** Choose `Players / Team` (`2–15`) and toggle `Common Player` ON/OFF during setup or anytime mid-match.
-- **Full Inline Roster Expansion & Search:** In addition to `"Search & Pick from All Players"`, the quick-add roster now includes a `"Show all X players ▾"` chip to display every unassigned player inline on the setup screen.
-- **Retire Hurt End-of-Lineup Return:** Retired-hurt batters stay queued behind yet-to-bat teammates and automatically unlock once the end of the batting lineup is reached (with an optional `"Early return"` switch for gully overrides).
-- **Safe Upgrade (`MIGRATION_1_2`):** Non-destructive Room migration (`version 1 → 2`) with `.fallbackToDestructiveMigration()` removed — all saved players and matches are preserved on upgrade.
-- **Visible Version Badge & Cache-Proof APK URL:** Displays `v1.2.0` in Home and Settings, and serves `royal-gully-scorer-v1.2.0.apk` directly so browsers never reuse a cached `v1.0.0` download.
+## What's New in v1.6.2
+- **Reduced Google Play Protect false positives:** Removed the `REQUEST_INSTALL_PACKAGES` permission and disabled R8 identifier obfuscation (`-dontobfuscate`) while keeping code/resource shrinking enabled so the APK stays compact (`1.9 MB`).
+- **Browser-based updates:** **Settings → App Updates → Check for Updates** still checks for newer releases on demand (zero background network calls), and now opens the verified APK download in your system browser instead of self-installing from inside the app.
+- **Seamless update from v1.6.0 / v1.6.1:** Signed with the same dedicated release keystore (`b8d57cf0dd150013fbd582a275e2bc2407354b04106547f8f1d71c37fa5f14f0`).
+
+## Upgrading from v1.5.0 or earlier (One-Time Step)
+Releases starting with `v1.6.0` switched from a debug key to a dedicated release signing key, so Android requires a one-time uninstall before installing `v1.6.2`:
+1. Open your existing app → **Settings & Rules → Backup & Restore (JSON) → Export** and save your `.json` backup.
+2. **Uninstall** the older app (`v1.5.0` or earlier).
+3. Download and install **`royal-gully-scorer-v1.6.2.apk`**.
+4. Open **`v1.6.2`** → **Settings & Rules → Backup & Restore (JSON) → Import** and restore your backup.
+
+*(Once you're on `v1.6.0+`, all future releases update seamlessly in-place.)*
+
+## Google Play Protect Prompts
+Because this APK is downloaded directly instead of from the Google Play Store, Android may show:
+- **"App scan recommended"** → Tap **Scan app**.
+- **"Harmful app blocked"** → Tap **More details ⌄ → Install anyway**. *(If "Install anyway" isn't shown, temporarily turn off **Play Store → Profile → Play Protect → Settings → Scan apps with Play Protect**, install the APK, and turn scanning right back on.)*
